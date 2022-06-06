@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Welcome](#Welcome)
+2. [IFSC TEST](#IFSC-Test)
+
 # WELCOME
 
 ## IFSC TEST
