@@ -1,16 +1,16 @@
 # Table of Contents
 1. [Welcome](#Welcome)
-2. [IFSC TEST](#IFSC-Test)
+2. [IFESC TEST](#IFSC-Test)
 
 # WELCOME
 
-## IFSC TEST
+## IFESC TEST
 
 ### USER GUIDE
 
 **Introduction:**
 
-_Welcome to IFSC. This tool is for 'Financial Management'._
+_Welcome to IFESC. This tool is for 'Financial Management'._
 
 | A | B | C |
 |---|---|---|
