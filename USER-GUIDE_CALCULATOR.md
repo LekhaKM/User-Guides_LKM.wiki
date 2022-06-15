@@ -1,3 +1,8 @@
+# TABLE OF CONTENTS
+1. [CONCEPT](#Concept)
+2. [TASK](#Task)
+2. [REFERENCE](#Reference)
+
 # CONCEPT
 ## SUMMARY
 This user guide provides details about the Calculator application and its functions.
