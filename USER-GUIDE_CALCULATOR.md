@@ -3,18 +3,20 @@
 This user guide provides details about the Calculator application and its functions.
 
 ## Detailed overview:
-Calculator application is used to perform arithmetic operations such as addition, subtraction, multiplication division, etc.,. It provides fast and accurate results. This application has several types as mentioned below:
+Calculator application is used to perform arithmetic operations such as addition, subtraction, multiplication division, etc. It provides fast and accurate results. This application has several types as mentioned below:
 * Standard
 * Scientific
 * Programmer
 * Date Calculation
 * Currency
 
-This guide provides details about the Standard calculator and its functions.
+This guide provides details about the Standard calculator application and its functions.
 
 ## Example:
 If you buy a goods for Rs.87900 and you gave the shopkeeper Rs.100000. How much is the balance amount?
+
 100000 - 87900 = 12100
+
 Rs. 12100 will be your balance amount.
 
 # TASK:
@@ -112,6 +114,7 @@ _Note: Enter the required number of digits and follow the steps 1 to 8._
 
 # REFERENCE:
 _* Computer Hope_
+
 _* Calc_Ssm_
 
 
