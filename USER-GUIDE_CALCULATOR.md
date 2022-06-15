@@ -3,7 +3,7 @@
 This user guide provides details about the Calculator application and its functions.
 
 ## Detailed overview:
-Calculator application is used to perform arithmetic operations such as addition, subtraction, multiplication division, etc.. of numbers. It provides fast and accurate results. This application has several types as mentioned below:
+Calculator application is used to perform arithmetic operations such as addition, subtraction, multiplication division, etc.,. It provides fast and accurate results. This application has several types as mentioned below:
 * Standard
 * Scientific
 * Programmer
